@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1E3A8A</color>      <color name="colorPrimaryDark">#172554</color>  <color name="colorAccent">#3B82F6</color>      <color name="white">#FFFFFF</color>             <color name="flatui_turquoise">#3B82F6</color>
+    <color name="flatui_wet_asphalt">#1E3A8A</color>
+    <color name="flatui_midnight_blue">#172554</color>
+    <color name="flatui_pumpkin">#Eab308</color>    <color name="flatui_pomegranate">#EF4444</color> <color name="flatui_clouds">#F8FAFC</color>      <color name="flatui_silver">#E2E8F0</color>      <color name="flatui_asbestos">#475569</color>    </resources>

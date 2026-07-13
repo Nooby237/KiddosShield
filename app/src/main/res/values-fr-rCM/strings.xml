@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">KiddosShield</string>
+    <string name="id" translatable="false">487946012349-brimdf043dkkn6de7uspdv91mo7rc9s0.apps.googleusercontent.com</string>
+    <string name="parent_name">Nom du parent</string>
+    <string name="login_button">Connexion</string>
+    <string name="forgot_your_password">Mot de passe oublié ?</string>
+    <string name="or">OU</string>
+    <string name="email_address">Adresse e-mail</string>
+    <string name="name">Nom</string>
+    <string name="password">Mot de passe</string>
+    <string name="sign_up">S\'inscrire</string>
+    <string name="sign_up_here">Inscrivez-vous ici</string>
+    <string name="parent_email">Adresse e-mail du parent</string>
+    <string name="enter_your_email_address">Veuillez entrer votre adresse e-mail pour réinitialiser votre mot de passe.</string>
+    <string name="your_email">Votre e-mail</string>
+    <string name="child_name">Nom de l\'enfant</string>
+    <string name="activity_log">Journal d\'activité</string>
+    <string name="apps">Applications</string>
+    <string name="location">Localisation</string>
+    <string name="child_app_name">Nom de l\'application</string>
+    <string name="this_app_is_blocked_by_your_parents">Est bloquée par vos parents</string>
+    <string name="web_filter" translatable="false">Web Filter</string>
+    <string name="select_geofence_s_center">Centre</string>
+    <string name="diameter_in_meters">Diamètre en mètres</string>
+    <string name="device_admin_description">Autoriser KiddosShield à verrouiller l\'appareil</string>
+    <string name="device_admin" translatable="false">KiddosShield</string>
+    <string name="device_admin_explanation">KiddosShield doit être administrateur de l\'appareil pour pouvoir verrouiller le téléphone</string>
+    <string name="device_admin_enabled">Administrateur de l\'appareil activé</string>
+    <string name="device_admin_disabled">Administrateur de l\'appareil désactivé</string>
+    <string name="ok">OK</string>
+    <string name="phone_unlocked">Téléphone déverrouillé</string>
+    <string name="phone_locked">Téléphone verrouillé</string>
+    <string name="lock_timer_set_after">Le téléphone sera verrouillé après</string>
+    <string name="hours">heures</string>
+    <string name="web_filter_disabled" translatable="false">Web filter disabled</string>
+    <string name="web_filter_enabled" translatable="false">Web filter enabled</string>
+    <string name="hh">HH</string>
+    <string name="two_dots">:</string>
+    <string name="mm">MM</string>
+    <string name="and">et</string>
+    <string name="minutes">minutes</string>
+    <string name="maximum_is_23_hours">Entrez une valeur valide pour les heures, maximum 23 heures</string>
+    <string name="maximum_is_59_minutes">Entrez une valeur valide pour les minutes, maximum 59 minutes</string>
+    <string name="enter_a_valid_number">Entrez un nombre valide</string>
+    <string name="cancel">Annuler</string>
+    <string name="canceled">Annulé</string>
+    <string name="lock_appname" translatable="false">Lock AppName</string>
+    <string name="remember_me">Se souvenir de moi</string>
+    <string name="authentication_failed">Authentification échouée</string>
+    <string name="authentication_succeeded">Authentification réussie</string>
+    <string name="enter_valid_email">Entrez une adresse e-mail valide</string>
+    <string name="email_isnt_registered">Cet e-mail n\'est pas enregistré</string>
+    <string name="wrong_password">Mot de passe incorrect</string>
+    <string name="loading">Chargement…</string>
+    <string name="enter_your_password">Entrez votre mot de passe</string>
+    <string name="this_email_isnt_registered_as_parent">Cet e-mail n\'est pas enregistré en tant que parent</string>
+    <string name="verification_email_sent_it_may_be_within_your_drafts">E-mail de vérification envoyé</string>
+    <string name="email_is_already_in_use">Cet e-mail est déjà utilisé</string>
+    <string name="weak_password">Mot de passe trop faible</string>
+    <string name="sign_up_falied">Inscription échouée</string>
+    <string name="enter_valid_password">Entrez un mot de passe valide</string>
+    <string name="kid" translatable="false">Kiddos</string>
+    <string name="safe" translatable="false">Shield</string>
+    <string name="image_uploaded_successfully">Image téléchargée avec succès</string>
+    <string name="image_upload_error">Erreur lors du téléchargement de l\'image</string>
+
+    <string name="language">Langue</string>
+    <string name="change_password">Modifier le mot de passe</string>
+    <string name="logout">Déconnexion</string>
+    <string name="delete_account">Supprimer le compte</string>
+    <string name="rate_us">Notez-nous</string>
+    <string name="about">À propos</string>
+    <string name="send_feedback">Envoyer un avis</string>
+    <string name="general">Général</string>
+    <string name="account">Compte</string>
+    <string name="info">Info</string>
+    <string name="website">Site web</string>
+    <string name="version">Version</string>
+    <string name="choose_email_client">Choisir un client e-mail</string>
+    <string name="settings">Paramètres</string>
+    <string name="sign_up_with_google">S\'inscrire avec Google</string>
+    <string name="login_with_google">Se connecter avec Google</string>
+    <string name="new_here">Vous n\'avez pas de compte ?</string>
+    <string name="home">Accueil</string>
+    <string name="confirm">Confirmer</string>
+    <string name="do_you_want_to_logout">Voulez-vous vous déconnecter ?</string>
+    <string name="account_deleted">Compte supprimé</string>
+    <string name="password_updated">Mot de passe mis à jour</string>
+    <string name="kids">Enfants</string>
+    <string name="no_kids_added_yet">Aucun enfant ajouté pour l\'instant</string>
+    <string name="back">Retour</string>
+    <string name="next">Suivant</string>
+    <string name="permission_explanation">Explication des autorisations</string>
+    <string name="permission_explanation_main">Pour permettre à KiddosShield de fonctionner correctement, veuillez accepter les autorisations suivantes.</string>
+    <string name="permission_explanation_sms">Nous avons besoin de lire les messages afin de les afficher au parent.</string>
+    <string name="permission_explanation_phone_calls">Nous avons besoin d\'accéder aux informations d\'appel afin de les afficher au parent.</string>
+    <string name="permission_explanation_settings">Pour verrouiller le téléphone de l\'enfant et bloquer/débloquer les applications, nous avons besoin des autorisations suivantes.</string>
+    <string name="send_sms_permission">Autorisation d\'envoi de SMS</string>
+    <string name="read_sms_permission">Autorisation de lecture des SMS</string>
+    <string name="receive_sms_permission">Autorisation de réception des SMS</string>
+    <string name="permission_granted">Autorisation accordée</string>
+    <string name="permission_denied">Autorisation refusée</string>
+    <string name="send_sms_explanation">Cette autorisation est nécessaire pour voir les messages envoyés par votre enfant</string>
+    <string name="phone_state_permission">Autorisation d\'état du téléphone</string>
+    <string name="read_call_log_permission">Autorisation de lecture du journal d\'appels</string>
+    <string name="read_contacts_permission">Autorisation de lecture des contacts</string>
+    <string name="read_sms_explanation">Cette autorisation est nécessaire pour lire les messages de votre enfant</string>
+    <string name="receive_sms_explanation">Cette autorisation est nécessaire pour lire les messages reçus par votre enfant</string>
+    <string name="read_phone_state_explanation">Cette autorisation est nécessaire pour voir les informations d\'appel de votre enfant</string>
+    <string name="read_call_log_explanation">Cette autorisation est nécessaire pour consulter le journal d\'appels de votre enfant</string>
+    <string name="read_contacts_explanation">Cette autorisation est nécessaire pour obtenir les noms des contacts de votre enfant</string>
+    <string name="location_permission">Autorisation de localisation</string>
+    <string name="write_settings_permission">Autorisation de modification des paramètres</string>
+    <string name="overlay_permission">Autorisation de superposition</string>
+    <string name="package_usage_permission">Autorisation d\'utilisation des packages</string>
+    <string name="location_permission_explanation">Cette autorisation est nécessaire pour vous permettre d\'obtenir la localisation de votre enfant</string>
+    <string name="write_settings_permission_explanation">Cette autorisation est nécessaire pour permettre à KiddosShield de bloquer d\'autres applications</string>
+    <string name="overlay_permission_explanation">Cette autorisation est nécessaire pour surveiller d\'autres applications</string>
+    <string name="package_usage_permission_explanation">Cette autorisation est nécessaire pour permettre à KiddosShield d\'obtenir et de transmettre les informations sur les applications de votre enfant</string>
+    <string name="finish">Terminer</string>
+    <string name="device_admin_permission">Autorisation d\'administrateur de l\'appareil</string>
+    <string name="please_allow_permissions">Veuillez accorder toutes les autorisations pour permettre à KiddosShield de fonctionner correctement</string>
+    <string name="please_allow_location_permission">Veuillez autoriser l\'accès à la localisation</string>
+    <string name="password_reset_email_sent">E-mail de réinitialisation du mot de passe envoyé, il peut se trouver dans vos brouillons</string>
+    <string name="name_validation">Entrez un nom de moins de 15 caractères</string>
+    <string name="please_add_a_profile_image">Veuillez ajouter une photo de profil</string>
+    <string name="if_he_exceeded_it_you_will_be_alerted">, si dépassé, vous serez alerté</string>
+    <string name="phone">téléphone</string>
+    <string name="lock">Verrouiller</string>
+    <string name="now_or_after_a_period">maintenant, ou après une période de temps ?</string>
+    <string name="upper_dot_s" translatable="false">\'s</string>
+    <string name="device">appareil</string>
+    <string name="please_enter_a_valid_diameter">Veuillez entrer un diamètre valide</string>
+    <string name="minutes_ago">Il y a quelques min</string>
+    <string name="unknown_number">Numéro inconnu</string>
+    <string name="a_moment_ago">Il y a un instant</string>
+    <string name="yesterday">Hier</string>
+    <string name="deleted_the_app">a désinstallé l\'application.</string>
+    <string name="contacts">Contacts</string>
+    <string name="messages">Messages</string>
+    <string name="calls">Appels</string>
+    <string name="no_messages_received_yet">Aucun message reçu pour l\'instant</string>
+    <string name="no_calls_received_yet">Aucun appel reçu pour l\'instant</string>
+    <string name="no_contacts_found">Aucun contact trouvé</string>
+    <string name="phone_call_permission_explanation">Cette autorisation est nécessaire pour pouvoir appeler le contact</string>
+    <string name="who_will_be_using_this_device">Qui utilisera cet appareil ?</string>
+    <string name="welcome_to">Bienvenue sur</string>
+    <string name="parent">Parent</string>
+    <string name="child">Enfant</string>
+    <string name="please_enter_this_child_parent_email">Veuillez entrer l\'adresse e-mail du parent de cet enfant</string>
+    <string name="setup_geo_fence_on">Configurer un Géo-Fence sur</string>
+    <string name="please_download_google_play_services">Veuillez télécharger les services Google Play</string>
+    <string name="stop">Arrêter</string>
+    <string name="is_out_of_the_fence">est sorti de la zone</string>
+    <string name="cant_start_the_fence_without_your_location">Veuillez activer votre localisation, nous ne pouvons pas démarrer la zone sans elle</string>
+    <string name="s_device" translatable="false">\'s device</string>
+    <string name="no_location_history_found">Aucun historique de localisation trouvé pour</string>
+    <string name="center">Centre :</string>
+    <string name="diameter">Diamètre :</string>
+    <string name="please_verify">Veuillez vérifier votre boîte de réception pour un e-mail de confirmation. Cliquez sur le lien dans l\'e-mail pour confirmer votre adresse e-mail</string>
+    <string name="account_verification">Vérification du compte</string>
+    <string name="resend_verification_email">Renvoyer l\'e-mail de vérification</string>
+    <string name="you_re_offline_ncheck_your_connection_and_try_again">Vous êtes hors ligne \nVérifiez votre connexion et réessayez</string>
+    <string name="connected">Connecté</string>
+    <string name="please_enable_your_gps">Veuillez activer votre GPS</string>
+    <string name="please_allow_the_following_permissions">Veuillez accepter les autorisations suivantes pour permettre à KiddosShield de fonctionner correctement</string>
+    <string name="about_message">KiddosShield est une application Android de contrôle parental gratuite et open source qui permet aux parents de surveiller l\'activité de leurs enfants. KiddosShield a été développée comme projet de fin d\'études par les membres indiqués ci-dessous</string>
+    <string name="many_thanks_goes_to_freepik_and_smashiocns_for_the_graphics">Merci à freepik.com et smashiocns.com pour les graphiques</string>
+    <string name="developers">Développeurs</string>
+    <string name="mahmoud_mansour">Mahmoud Mansour</string>
+    <string name="khalid_samir">Khalid Samir</string>
+    <string name="supervisor">Superviseur</string>
+    <string name="d_marwa_abbas">D. Marwa Abbas</string>
+    <string name="_1_0">1.0</string>
+    <string name="select_app_language">Sélectionner la langue de KiddosShield</string>
+    <string name="enter_your_old_and_new_passowrd">Entrez votre ancien et nouveau mot de passe</string>
+    <string name="old_password">Ancien mot de passe</string>
+    <string name="new_password">Nouveau mot de passe</string>
+    <string name="reenter_new_password">Confirmez le nouveau mot de passe</string>
+    <string name="new_password_doesnt_match">Le nouveau mot de passe ne correspond pas</string>
+    <string name="enter_your_password_to_delete_your_account">Entrez votre mot de passe pour supprimer votre compte</string>
+    <string name="would_you_love_to_add_a_profile_image">Souhaitez-vous ajouter une photo de profil ?</string>
+    <string name="please_turn_on_the_gps">Veuillez activer le GPS</string>
+
+    <string-array name="app_languages">
+        <item>English</item>
+        <item>Français</item>
+    </string-array>
+</resources>

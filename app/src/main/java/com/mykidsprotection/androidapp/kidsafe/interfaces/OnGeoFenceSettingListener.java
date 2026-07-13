@@ -1,0 +1,5 @@
+package com.mykidsprotection.androidapp.kidsafe.interfaces;
+
+public interface OnGeoFenceSettingListener {
+    void onGeoFenceSet(String geoFenceCenter, double geoFenceDiameter);
+}

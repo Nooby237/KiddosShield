@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "401375481848",
+    "firebase_url": "https://kidsafe-a7472-default-rtdb.firebaseio.com",
+    "project_id": "kidsafe-a7472",
+    "storage_bucket": "kidsafe-a7472.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:401375481848:android:c7551af7f2c40bc0b1100d",
+        "android_client_info": {
+          "package_name": "com.mansourappdevelopment.androidapp.kidsafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqM8vwZarM4dt9g5Pix8-qrF_ZSayN7u0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:401375481848:android:e065345700695b20b1100d",
+        "android_client_info": {
+          "package_name": "com.mykidsprotection.androidapp.kidsafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqM8vwZarM4dt9g5Pix8-qrF_ZSayN7u0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
